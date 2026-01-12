@@ -1,7 +1,4 @@
-# Anomaly-Detection-System-for-Business-Metrics
----
-
-## Version A: Data Analyst–Focused README
+# Anomaly-Detection-System
 
 ### Overview
 This project demonstrates an end-to-end anomaly detection pipeline for business metrics to identify unusual patterns such as sudden spikes or drops. The focus is on **data quality, trend analysis, and clear business interpretation**,moving beyond exploratory notebooks into automation and scheduled execution using Zerve.
@@ -45,7 +42,7 @@ The project is structured into modular notebooks that is converted into Zerve wo
 
 ### Visual Outputs
 **Anomaly Score Distribution**
-![Anomaly Scores](outputs/output.png)
+![Anomaly Scores](output/output.png)
 
 **Zerve Canvas Visualization**
-![Zerve Canvas Output](outputs/canvas.png)
+![Zerve Canvas Output](output/canvas.png)
